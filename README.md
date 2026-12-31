@@ -12,4 +12,7 @@ A college project on multi-robot warehouse automation.
 Code, ArUco markers, circuit diagram, documents, photos and presentation are in the "swarm robots" folder.
 
 ## My Contribution
-- [Write what you personally built]
+- Procured the robot components
+- Handled soldering and wiring connections
+- Supported code development
+- Prepared project reports and presentations (PPT) 
